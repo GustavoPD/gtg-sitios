@@ -1324,6 +1324,10 @@ span.flatpickr-weekday { color: var(--gtg-gold); font-weight: 500; }
 .promo-modal-media img { width: 100%; height: auto; max-height: 100%; object-fit: contain; }
 .promo-modal-body { padding: 2.5rem; }
 .promo-modal-title { font-size: 2.2rem; font-weight: 500; margin-bottom: .75rem; }
+/* Popup solo imagen (sections/home/popup.php): entra entera en la pantalla (imagen vertical 4:5) */
+.promo-modal--imagen .modal-dialog { max-width: min(500px, calc((100vh - 3.5rem) * .8), calc(100vw - 2rem)); margin-left: auto; margin-right: auto; }
+.promo-modal--imagen .modal-content { background: transparent; }
+.promo-modal--imagen img { display: block; width: 100%; height: auto; }
 
 /* -------------------------------------------------------------------------
    15. Parallax (ver assets/js/parallax.js)

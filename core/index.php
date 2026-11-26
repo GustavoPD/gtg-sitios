@@ -27,6 +27,8 @@ include ROOT . '/includes/head.php';
   ?>
 </main>
 
+<?php include ROOT . '/sections/home/popup.php';   // popup de imagen (sitio.php > 'popup'), si el sitio tiene ?>
+
 <?php
 include ROOT . '/includes/footer.php';
 include ROOT . '/includes/whatsapp.php';

@@ -46,6 +46,16 @@ return [
     'promociones', 'agencias', 'hotel-management', 'destinos', 'galeria',
   ],
 
+  // Popup de imagen al entrar a la home (una vez por pestaña). Para sacarlo: comentar o borrar este bloque.
+  // Al poner otro popup, cambiar también el 'id' (así se muestra de nuevo a quienes ya cerraron el anterior).
+  'popup'    => [
+    'id'     => 'black-friday-2026',
+    'imagen' => 'popups/popup-black-friday.webp',
+    'alt'    => ['es' => 'Black Friday en Grupo Tierra Gaucha', 'en' => 'Black Friday at Grupo Tierra Gaucha', 'pt' => 'Black Friday no Grupo Tierra Gaucha'],
+    // Al tocar la imagen abre WhatsApp con este mensaje (o 'url' => 'reservar' para ir al buscador)
+    'whatsapp' => ['es' => 'Hola, quiero reservar con la promo del Black Friday.', 'en' => 'Hello, I would like to book with the Black Friday offer.', 'pt' => 'Olá, quero reservar com a promoção da Black Friday.'],
+  ],
+
   'agencias' => ['bariloche-experience', 'foz-experience', 'tierra-gaucha-viagens'],   // banners de la home
   'destinos' => ['br', 'cl'],                                                          // "Otros destinos"
 

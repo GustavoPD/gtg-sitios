@@ -101,7 +101,7 @@ return [
     'ubicacion' => 'Bariloche',
     'filtro'    => 'bariloche',
     'url'       => 'https://m383hotelbariloche.com.ar/',
-    'motor'     => ['host' => 'reservas.m383hotelbariloche.com.ar', 'id' => 2403],
+    'motor'     => ['host' => 'reservas.m383hotelbariloche.com.ar', 'id' => 2404],
     'imagen'    => 'hoteles/m383-fachada.webp',
     'logo'      => 'marcas/m383.png',
     'descripcion' => ['es' => 'Diseño actual, espacios funcionales y un equipo atento para disfrutar de Bariloche en cualquier temporada.', 'en' => 'Modern design, functional spaces and an attentive team to enjoy Bariloche in any season.', 'pt' => 'Design atual, espaços funcionais e uma equipe atenciosa para aproveitar Bariloche em qualquer temporada.'],

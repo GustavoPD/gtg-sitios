@@ -42,5 +42,5 @@ Todas las URLs se arman con `url()` y `BASE` (config.php), así que el mismo có
 - Cifras: se usa 13 hoteles en todo el sitio (en realidad son 11; se actualiza junto con los PDFs del cliente).
 - CMS: promociones (hacer configurables los "promo-details"). La grilla ya se adapta sola: 2 promos = 2 columnas, 3 = 3, más = carrusel.
 - Versiones A/B a decidir: `?hoteles=v1|v2`, `?buscador=v1|v2`, `?contadores=hero|nosotros` (por defecto, las nuevas).
-- Motor de reservas: conectado (portal idPortal=25 + idHotel de cada hotel en `data/hoteles.php`, campo `motor`). Concept Buenos Aires (2925) en refacción.
+- Motor de reservas: conectado (portal idPortal=25 + idHotel de cada hotel en `core/data/hoteles.php`, campo `motor`; ej. M383 = 2404). Concept Buenos Aires (2925) en refacción.
 - Logos SVG, info del Grupo (sección Servicios oculta).

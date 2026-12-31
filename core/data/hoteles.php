@@ -78,6 +78,7 @@ return [
     'filtro'    => 'bariloche',
     'url'       => 'https://lakeapartments.com.ar/',
     'motor'     => ['host' => 'reservas.grupotierragaucha.com.ar', 'id' => 2706],   // no tiene subdominio propio
+    'pet_friendly' => true,   // sello "Pet Friendly" junto al nombre en las cards
     'imagen'    => 'hoteles/lake-apartments.webp',
     'logo'      => 'marcas/lake-apartments.png',
     'descripcion' => ['es' => 'Departamentos equipados con cocina y living, para quienes prefieren la independencia de sentirse como en casa.', 'en' => 'Apartments with a kitchen and living room, for those who prefer the independence of feeling at home.', 'pt' => 'Apartamentos equipados com cozinha e sala de estar, para quem prefere a independência de se sentir em casa.'],
